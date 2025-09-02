@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Memori Kartu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Game Memori Kartu</h1>
+        
+        <div id="lobby">
+            <p>Temukan pasangan yang cocok secepat mungkin dengan moves sedikit mungkin!</p>
+            <button id="playBtn" class="btn">Main Sekarang</button>
+            
+            <div class="instructions">
+                <h3>Cara Bermain:</h3>
+                <ol>
+                    <li>Klik tombol "Main Sekarang" untuk memulai</li>
+                    <li>Klik pada kartu untuk membaliknya</li>
+                    <li>Temukan dua kartu dengan simbol yang sama</li>
+                    <li>Selesaikan permainan dengan moves sedikit mungkin</li>
+                </ol>
+            </div>
+        </div>
+        
+        <div id="gameScreen" class="hidden">
+            <div class="stats">
+                <div id="timer">Time: 0s</div>
+                <div id="moves">Moves: 0</div>
+            </div>
+            
+            <div id="gameBoard" class="game-board"></div>
+            
+            <button id="restartBtn" class="btn">Main Lagi</button>
+            
+            <div id="winMessage" class="win-message hidden">
+                <h2>Selamat! Anda Menang! 🎉</h2>
+                <p>Anda menyelesaikan permainan dalam <span id="finalMoves">0</span> moves dan <span id="finalTime">0</span> detik!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
